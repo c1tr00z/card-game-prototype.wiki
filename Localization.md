@@ -1,1 +1,1 @@
-Localization contents in (google spreadsheet)[https://docs.google.com/spreadsheets/d/162NhHUMcg7C0vS_mYy5dvPJ5FTKMyPdfszXZEs5mF1w]
+Localization contents in [google spreadsheet](https://docs.google.com/spreadsheets/d/162NhHUMcg7C0vS_mYy5dvPJ5FTKMyPdfszXZEs5mF1w)
