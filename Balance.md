@@ -1,0 +1,1 @@
+Game balance contents in [google spreadsheet](https://docs.google.com/spreadsheets/d/1g8i9_V9Dw_EfQcPe5TBv0OOcqwR6OzCMvgkYTXYrmRs)
